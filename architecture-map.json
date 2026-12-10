@@ -1,20 +1,20 @@
 {
   "schemaVersion": "2.1.0",
   "repository": "cheffer0723/asymmetry",
-  "commit": "fa26b7935a1aa21f4ace5d75945bc116fa8565a8",
-  "generatedAt": "2026-11-25T00:13:58.067Z",
+  "commit": "b81d12b5cb8dea20d5dead9361bc273d559a2ff3",
+  "generatedAt": "2026-12-10T11:07:50.258Z",
   "fidelity": {
     "principle": "repository-is-source-of-truth",
     "inferredEdges": "labelled",
     "visualStatus": "never-upgrade-evidence"
   },
   "stats": {
-    "files": 278,
+    "files": 279,
     "directories": 100,
     "symbols": 1251,
-    "headings": 151,
-    "nodes": 1780,
-    "edges": 5805
+    "headings": 161,
+    "nodes": 1791,
+    "edges": 5833
   },
   "nodes": [
     {
@@ -902,8 +902,8 @@
       "group": "root",
       "kind": "configuration",
       "status": "source",
-      "size": 809,
-      "lines": 19,
+      "size": 826,
+      "lines": 20,
       "symbols": [],
       "headings": []
     },
@@ -1071,12 +1071,13 @@
       "group": "root",
       "kind": "document",
       "status": "attention",
-      "size": 19144,
-      "lines": 309,
+      "size": 19479,
+      "lines": 313,
       "symbols": [],
       "headings": [
         "Asymmetry Agent Rules",
         "STOP — the owner's rules (read first, every session)",
+        "Memory file (owner-set 2026-12-10)",
         "What we are building — and how we work now (owner-set 2026-08-23)",
         "Core rule",
         "Where truth lives — read this before trusting any document",
@@ -1103,6 +1104,16 @@
       "id": "heading:ASYMMETRY_AGENT_RULES.md#STOP — the owner's rules (read first, every session)",
       "type": "heading",
       "label": "STOP — the owner's rules (read first, every session)",
+      "path": "ASYMMETRY_AGENT_RULES.md",
+      "group": "root",
+      "parent": "file:ASYMMETRY_AGENT_RULES.md",
+      "symbols": [],
+      "headings": []
+    },
+    {
+      "id": "heading:ASYMMETRY_AGENT_RULES.md#Memory file (owner-set 2026-12-10)",
+      "type": "heading",
+      "label": "Memory file (owner-set 2026-12-10)",
       "path": "ASYMMETRY_AGENT_RULES.md",
       "group": "root",
       "parent": "file:ASYMMETRY_AGENT_RULES.md",
@@ -1206,6 +1217,119 @@
       "path": "ASYMMETRY_AGENT_RULES.md",
       "group": "root",
       "parent": "file:ASYMMETRY_AGENT_RULES.md",
+      "symbols": [],
+      "headings": []
+    },
+    {
+      "id": "file:MEMORY.md",
+      "type": "file",
+      "label": "MEMORY.md",
+      "path": "MEMORY.md",
+      "group": "root",
+      "kind": "document",
+      "status": "source",
+      "size": 40959,
+      "lines": 474,
+      "symbols": [],
+      "headings": [
+        "MEMORY: read this first, and add to it after every PR",
+        "How to use this file",
+        "This repo: `asymmetry`",
+        "Who you are working with",
+        "Rules that hold in every repo",
+        "Repo map (from each repo's own README or instructions, 2026-12-10)",
+        "Log (newest first)",
+        "2026-12-10: memory file created",
+        "PR history (all PRs, newest first; copied from GitHub on 2026-12-10, titles only)"
+      ]
+    },
+    {
+      "id": "heading:MEMORY.md#MEMORY: read this first, and add to it after every PR",
+      "type": "heading",
+      "label": "MEMORY: read this first, and add to it after every PR",
+      "path": "MEMORY.md",
+      "group": "root",
+      "parent": "file:MEMORY.md",
+      "symbols": [],
+      "headings": []
+    },
+    {
+      "id": "heading:MEMORY.md#How to use this file",
+      "type": "heading",
+      "label": "How to use this file",
+      "path": "MEMORY.md",
+      "group": "root",
+      "parent": "file:MEMORY.md",
+      "symbols": [],
+      "headings": []
+    },
+    {
+      "id": "heading:MEMORY.md#This repo: `asymmetry`",
+      "type": "heading",
+      "label": "This repo: `asymmetry`",
+      "path": "MEMORY.md",
+      "group": "root",
+      "parent": "file:MEMORY.md",
+      "symbols": [],
+      "headings": []
+    },
+    {
+      "id": "heading:MEMORY.md#Who you are working with",
+      "type": "heading",
+      "label": "Who you are working with",
+      "path": "MEMORY.md",
+      "group": "root",
+      "parent": "file:MEMORY.md",
+      "symbols": [],
+      "headings": []
+    },
+    {
+      "id": "heading:MEMORY.md#Rules that hold in every repo",
+      "type": "heading",
+      "label": "Rules that hold in every repo",
+      "path": "MEMORY.md",
+      "group": "root",
+      "parent": "file:MEMORY.md",
+      "symbols": [],
+      "headings": []
+    },
+    {
+      "id": "heading:MEMORY.md#Repo map (from each repo's own README or instructions, 2026-12-10)",
+      "type": "heading",
+      "label": "Repo map (from each repo's own README or instructions, 2026-12-10)",
+      "path": "MEMORY.md",
+      "group": "root",
+      "parent": "file:MEMORY.md",
+      "symbols": [],
+      "headings": []
+    },
+    {
+      "id": "heading:MEMORY.md#Log (newest first)",
+      "type": "heading",
+      "label": "Log (newest first)",
+      "path": "MEMORY.md",
+      "group": "root",
+      "parent": "file:MEMORY.md",
+      "symbols": [],
+      "headings": []
+    },
+    {
+      "id": "heading:MEMORY.md#2026-12-10: memory file created",
+      "type": "heading",
+      "label": "2026-12-10: memory file created",
+      "path": "MEMORY.md",
+      "group": "root",
+      "parent": "file:MEMORY.md",
+      "symbols": [],
+      "headings": []
+    },
+    {
+      "id": "heading:MEMORY.md#PR history (all PRs, newest first; copied from GitHub on 2026-12-10, titles only)",
+      "type": "heading",
+      "label": "PR history (all PRs, newest first; copied from GitHub on 2026-12-10, titles only)",
+      "path": "MEMORY.md",
+      "group": "root",
+      "parent": "file:MEMORY.md",
       "symbols": [],
       "headings": []
     },
@@ -25776,6 +25900,12 @@
     },
     {
       "from": "file:ASYMMETRY_AGENT_RULES.md",
+      "to": "heading:ASYMMETRY_AGENT_RULES.md#Memory file (owner-set 2026-12-10)",
+      "type": "contains-heading",
+      "confidence": "parser-derived"
+    },
+    {
+      "from": "file:ASYMMETRY_AGENT_RULES.md",
       "to": "heading:ASYMMETRY_AGENT_RULES.md#What we are building — and how we work now (owner-set 2026-08-23)",
       "type": "contains-heading",
       "confidence": "parser-derived"
@@ -25831,6 +25961,162 @@
     {
       "from": "file:ASYMMETRY_AGENT_RULES.md",
       "to": "heading:ASYMMETRY_AGENT_RULES.md#Working style",
+      "type": "contains-heading",
+      "confidence": "parser-derived"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:packages/dead-drop/reference/observability/prometheus.example.yml",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:ASYMMETRY_AGENT_RULES.md",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:archive/tor-do-not-use/mobile/docs/research/2026-10-03-tor-attack-record.md",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:archive/tor-do-not-use/relay/tor-version-bump-pr371.patch",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:railway-frozen/spn-mailbox-3.json",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:railway-frozen/spn-mix-3.json",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:packages/dead-drop/apps/end-user-beta/assets/asymmetry-emblem-v1-2048.png",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:railway-frozen/spn-mailbox-4.json",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:.github/workflows/release.yml",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:archive/tor-do-not-use/mobile/modules/dead-drop-tor/ios/DeadDropTor.podspec",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:archive/tor-do-not-use/mobile/modules/dead-drop-tor/ios/DeadDropTorModule.swift",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:archive/tor-do-not-use/mobile/modules/dead-drop-tor/ios/generated/DeadDropTorRust.swift",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:archive/tor-do-not-use/mobile/modules/dead-drop-tor/ios/generated/DeadDropTorRustFFI.h",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:archive/tor-do-not-use/mobile/modules/dead-drop-tor/ios/generated/DeadDropTorRustFFI.modulemap",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:archive/tor-do-not-use/mobile/modules/dead-drop-tor/src/DeadDropTor.types.ts",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:archive/tor-do-not-use/mobile/modules/dead-drop-tor/src/DeadDropTorModule.ts",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "file:archive/tor-do-not-use/mobile/modules/dead-drop-tor/src/DeadDropTorModule.web.ts",
+      "type": "references",
+      "confidence": "inferred"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "heading:MEMORY.md#MEMORY: read this first, and add to it after every PR",
+      "type": "contains-heading",
+      "confidence": "parser-derived"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "heading:MEMORY.md#How to use this file",
+      "type": "contains-heading",
+      "confidence": "parser-derived"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "heading:MEMORY.md#This repo: `asymmetry`",
+      "type": "contains-heading",
+      "confidence": "parser-derived"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "heading:MEMORY.md#Who you are working with",
+      "type": "contains-heading",
+      "confidence": "parser-derived"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "heading:MEMORY.md#Rules that hold in every repo",
+      "type": "contains-heading",
+      "confidence": "parser-derived"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "heading:MEMORY.md#Repo map (from each repo's own README or instructions, 2026-12-10)",
+      "type": "contains-heading",
+      "confidence": "parser-derived"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "heading:MEMORY.md#Log (newest first)",
+      "type": "contains-heading",
+      "confidence": "parser-derived"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "heading:MEMORY.md#2026-12-10: memory file created",
+      "type": "contains-heading",
+      "confidence": "parser-derived"
+    },
+    {
+      "from": "file:MEMORY.md",
+      "to": "heading:MEMORY.md#PR history (all PRs, newest first; copied from GitHub on 2026-12-10, titles only)",
       "type": "contains-heading",
       "confidence": "parser-derived"
     },
@@ -32715,6 +33001,12 @@
       "to": "dir:docs/public-drafts/hz-25519-761",
       "type": "contained-in",
       "confidence": "path-derived"
+    },
+    {
+      "from": "file:docs/public-drafts/hz-25519-761/LICENSE-CHANGE.md",
+      "to": "file:MEMORY.md",
+      "type": "references",
+      "confidence": "inferred"
     },
     {
       "from": "file:docs/public-drafts/hz-25519-761/LICENSE-CHANGE.md",

@@ -1,8 +1,8 @@
 {
   "schemaVersion": "2.1.0",
   "repository": "cheffer0723/asymmetry",
-  "commit": "fa26b7935a1aa21f4ace5d75945bc116fa8565a8",
-  "generatedAt": "2026-11-25T00:13:58.067Z",
+  "commit": "b81d12b5cb8dea20d5dead9361bc273d559a2ff3",
+  "generatedAt": "2026-12-10T11:07:50.258Z",
   "fidelity": "city-summary",
   "stats": {
     "files": 0,
@@ -11,12 +11,12 @@
     "headings": 0,
     "nodes": 5,
     "edges": 0,
-    "fullFiles": 278,
+    "fullFiles": 279,
     "fullDirectories": 100,
     "fullSymbols": 1251,
-    "fullHeadings": 151,
-    "fullNodes": 1780,
-    "fullEdges": 5805
+    "fullHeadings": 161,
+    "fullNodes": 1791,
+    "fullEdges": 5833
   },
   "nodes": [
     {
@@ -66,14 +66,14 @@
   "groupMetrics": {
     "root": {
       "systems": 0,
-      "files": 63,
+      "files": 64,
       "directories": 27,
       "symbols": 70,
-      "headings": 92,
-      "nodes": 252,
-      "lines": 5417,
-      "bytes": 255999,
-      "weight": 17184.22704570867,
+      "headings": 102,
+      "nodes": 263,
+      "lines": 5896,
+      "bytes": 297310,
+      "weight": 18383.238156819774,
       "maxFileWeight": 1699.1444444444444
     },
     "ci": {
